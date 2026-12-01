@@ -10,6 +10,8 @@ typedef struct {
 
 void mat_fun(Mat m, float f(void));
 
+void mat_mul(Mat c, Mat a, Mat b);
+
 void mat_print(Mat m);
 
 #endif
