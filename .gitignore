@@ -1,0 +1,38 @@
+# Build output
+bin/
+obj/
+
+# Compiled files
+*.o
+*.obj
+*.d
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.gch
+*.pch
+*.dSYM/
+
+# Debug and profiling output
+core.[0-9]*
+vgcore.*
+gmon.out
+perf.data*
+*.gcda
+*.gcno
+*.gcov
+
+# Editor and tool files
+.vscode/
+.idea/
+.cache/
+compile_commands.json
+*.swp
+*.swo
+*~
+.DS_Store
