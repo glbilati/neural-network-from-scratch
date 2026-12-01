@@ -43,4 +43,14 @@ static inline float rng_f(void) {
   return (pcg32_random_r(&pcg32_global) >> 8) * 0x1.0p-24f;
 }
 
+static inline float rng_norm_old(void) {
+  float result = -6.0f;
+
+  for (size_t i = 0; i < 12; ++i) {
+    result += rng_f();
+  }
+
+  return result;
+}
+
 #endif // _RNG_H
