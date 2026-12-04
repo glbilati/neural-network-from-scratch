@@ -40,10 +40,10 @@ test: $(TEST_BINS)
 
 $(BIN)/$(TEST)/%: $(TEST)/%.c $(LIB_OBJS)
 	@mkdir -p $(@D)
-	$(CC) $(CFLAGS) $(LDFLAGS) $< -MMD -o $@
+	$(CC) $(CFLAGS) $(LDFLAGS) $< $(LIB_OBJS) $(LDLIBS) -MMD -o $@
 
 hot:
-	@find $(SRC) -type f | entr -c make run -B
+	@find $(SRC) $(TEST) -type f | entr -c make test
 
 clean:
 	@rm -rf $(BIN) $(OBJ)
